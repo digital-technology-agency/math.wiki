@@ -2,6 +2,7 @@ Welcome to **Mathematical experiments** the math wiki!
 
 ![Агентство цифровых технологий](https://github.com/digital-technology-agency/math/blob/master/pic/c-from-n-to-k.png?raw=true)
 
+Let there be **n** different objects. To find the number of combinations of **n** objects by **k**, we will choose combinations of **m** objects in all possible ways, while paying attention to the different composition of the combinations, but not the order (it is not important here, unlike the placements).
 
 # Intro
 [![Go](https://github.com/digital-technology-agency/math/actions/workflows/go.yml/badge.svg)](https://github.com/digital-technology-agency/math/actions/workflows/go.yml)
