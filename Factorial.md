@@ -23,3 +23,18 @@ func Example() {
     */ 
 }
 ```
+## Recalculate factorial with tree
+
+```go
+
+import "github.com/digital-technology-agency/math"
+
+func Example() {
+    n := 4
+    value := math.FactorialTreeString(n)
+	fmt.Printf("Result: %s", value)
+    /*
+        Result: 24    
+    */ 
+}
+```
